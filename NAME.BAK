@@ -1,0 +1,14 @@
+#include<iostreame.h>
+#include<conio.h>
+
+	void main()
+	{
+		clrscr();
+
+		cout<<"YOUR NAME:"<<"\nPAREKH BRIJESH A.";
+		cout<<"\nSTANDARD:" <<"\nSY BCA.";
+		cout<<"\nCOLLEGE:"<<"KAMANI SCIENCE COLLEGE.";
+		cout<<"\nCITY:"<<"AMRELI";
+
+		getch();
+	}

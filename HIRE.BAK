@@ -1,0 +1,48 @@
+#include<iostream.h>
+#include<conio.h>
+
+	class payal
+	{
+		public:
+		int a,b;
+	};
+	class bri:public payal
+	{
+		public:
+		void assign()
+		{
+			a=22;
+			b=6;
+		}
+		void show()
+		{
+			cout<<a<<endl<<b;
+		}
+	};
+	class us:public payal
+	{
+		public:
+		void assign()
+		{
+			a=22;
+			b=6;
+		}
+		void show()
+		{
+			cout<<a<<endl<<b;
+		}
+	};
+
+	void main()
+	{
+		clrscr();
+		bri b;
+		us p;
+		b.assign();
+		b.show();
+		p.assign();
+		p.show();
+		getch();
+
+		getch();
+	}
